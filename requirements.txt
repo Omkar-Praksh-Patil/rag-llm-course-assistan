@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+requests
+google-generativeai
+google-api-core
+python-dotenv
+openai-whisper

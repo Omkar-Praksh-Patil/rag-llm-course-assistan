@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Large data files (regeneratable)
+embeddings.joblib
+chat_history.json
+
+# Audio and Video files (large media files should not be uploaded)
+MP3_Videos/
+MP4_Videos/
+Transcripts_JSON/
+
+# Whisper source code (installed as a package)
+whisper/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
