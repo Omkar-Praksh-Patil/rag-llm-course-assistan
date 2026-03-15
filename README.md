@@ -4,6 +4,8 @@ An end-to-end **Retrieval-Augmented Generation (RAG)** system that lets you ask 
 
 > Built by **Omkar** | Powered by Whisper, Ollama, BGE-M3, Gemini & Streamlit
 
+![App Demo](./demo.gif)
+
 ---
 
 ## 🏗️ Architecture
